@@ -9,12 +9,15 @@ I build data pipelines that replace manual reporting with processes that are val
 
 ### Now
 
-**Healthcare data pipeline** *(in progress)*: Synthea patient data → Microsoft Fabric lakehouse → dbt models and tests → Power BI, with CI on every push.<br>
+**Next up:** gold and silver price pipeline on Snowflake and Airflow, with incremental loads and backfills.<br>
 **Research** *(DS@GT ARC)*: Biomedical relation extraction and knowledge graphs for the GutBrainIE task, targeting CLEF 2027.
 
 ---
 
 ### Selected work
+
+**[Healthcare data pipeline](https://github.com/GoldenJacket/healthcare-data-pipeline)**: Synthea patient data → Databricks (Unity Catalog, bronze/silver/gold) → dbt models with 25 tests → AI/BI dashboard. Runs daily as a Databricks Job defined in an Asset Bundle; CI runs every model and test on every push.<br>
+<sub>Databricks · dbt · SQL · Python · DuckDB · GitHub Actions</sub>
 
 **Kronos exception pipeline** *(production, Clemson University)*: Replaced a manual pay-period report with a Python pipeline that turns a 1,100+ record timekeeping export into supervisor-level exception reports, with SQL checks for holiday edge cases. Adopted as a standing process.<br>
 <sub>Python · pandas · SQL</sub>
@@ -35,6 +38,8 @@ I build data pipelines that replace manual reporting with processes that are val
 <p align="center">
   <img alt="SQL" src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white">
   <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
+  <img alt="dbt" src="https://img.shields.io/badge/dbt-FF694B?style=flat-square&logo=dbt&logoColor=white">
+  <img alt="Databricks" src="https://img.shields.io/badge/Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white">
   <img alt="pandas" src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white">
   <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white">
   <img alt="HL7 FHIR R4" src="https://img.shields.io/badge/HL7_FHIR_R4-E8412C?style=flat-square">
@@ -43,4 +48,4 @@ I build data pipelines that replace manual reporting with processes that are val
   <img alt="Linux" src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black">
   <img alt="Cloudflare" src="https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white">
 </p>
-<p align="center"><sub>Building now: dbt · Microsoft Fabric · Power BI</sub></p>
+<p align="center"><sub>Building now: Snowflake · Airflow · dbt</sub></p>

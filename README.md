@@ -25,6 +25,9 @@ I build data pipelines that replace manual reporting with processes that are val
 **[Patient-Portal](https://github.com/zacharytwallace/Patient-Portal)** *(CS 6440 team project; primary developer)*: Pulls SMART on FHIR R4 `Patient`, `Observation`, and `Condition` resources into a React app backed by Supabase/PostgreSQL with row-level security. LLM lab-result explanations are scoped as patient education, not diagnosis.<br>
 <sub>FHIR R4 · PostgreSQL/Supabase · React · Claude API · Cloudflare</sub>
 
+**[Cimic](https://devpost.com/software/cimic)** *(AI ATL 2025 hackathon, MLH Best Use of ElevenLabs winner; team of 4)*: Atlanta policy simulator that maps city zones and lets AI-voiced resident personas react to proposals like transit and affordable housing. I prepared the city demographic GeoJSON data in Python and built the per-zone data panels, the traffic-flow calculation, and the road-data loading view.<br>
+<sub>Python · TypeScript · React · Leaflet · GeoJSON</sub>
+
 **[HPC Job Submission Validator](https://github.com/Human-Augment-Analytics/admin-high-performance-computing/tree/main/HPC_Job_Submission)**: CLI that catches errors in SLURM job scripts before they burn shared cluster time on Georgia Tech's PACE cluster.<br>
 <sub>Python · SLURM</sub>
 

@@ -16,13 +16,13 @@ I build data pipelines that replace manual reporting with processes that are val
 
 ### Selected work
 
-**[Healthcare data pipeline](https://github.com/GoldenJacket/healthcare-data-pipeline)**: Synthea patient data → Databricks (Unity Catalog, bronze/silver/gold) → dbt models with 25 tests → AI/BI dashboard. Runs daily as a Databricks Job defined in an Asset Bundle; CI runs every model and test on every push.<br>
+**[Healthcare data pipeline](https://github.com/zacharytwallace/healthcare-data-pipeline)**: Synthea patient data → Databricks (Unity Catalog, bronze/silver/gold) → dbt models with 25 tests → AI/BI dashboard. Runs daily as a Databricks Job defined in an Asset Bundle; CI runs every model and test on every push.<br>
 <sub>Databricks · dbt · SQL · Python · DuckDB · GitHub Actions</sub>
 
 **Kronos leave report** *(Clemson University)*: Python script that replaced a manual pay-period task. It filters a 1,100+ record pending-leave export to the pay period and counts unapproved requests by supervisor, flagging which supervisors still had requests waiting on them. Handed off to HR and run every pay period.<br>
 <sub>Python · pandas</sub>
 
-**[Patient-Portal](https://github.com/GoldenJacket/Patient-Portal)** *(CS 6440 team project; primary developer)*: Pulls SMART on FHIR R4 `Patient`, `Observation`, and `Condition` resources into a React app backed by Supabase/PostgreSQL with row-level security. LLM lab-result explanations are scoped as patient education, not diagnosis.<br>
+**[Patient-Portal](https://github.com/zacharytwallace/Patient-Portal)** *(CS 6440 team project; primary developer)*: Pulls SMART on FHIR R4 `Patient`, `Observation`, and `Condition` resources into a React app backed by Supabase/PostgreSQL with row-level security. LLM lab-result explanations are scoped as patient education, not diagnosis.<br>
 <sub>FHIR R4 · PostgreSQL/Supabase · React · Claude API · Cloudflare</sub>
 
 **[HPC Job Submission Validator](https://github.com/Human-Augment-Analytics/admin-high-performance-computing/tree/main/HPC_Job_Submission)**: CLI that catches errors in SLURM job scripts before they burn shared cluster time on Georgia Tech's PACE cluster.<br>

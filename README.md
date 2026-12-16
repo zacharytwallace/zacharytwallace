@@ -1,7 +1,7 @@
 <h2 align="center">Zachary T Wallace</h2>
 <p align="center"><b>Data &amp; Analytics Engineer</b> · Healthcare &amp; Enterprise Data · Atlanta, GA</p>
 
-I build data pipelines that replace manual reporting with processes that are validated, repeatable, and easy to hand off. Four years running production network infrastructure at Clemson University taught me to design for uptime and for failure.
+I build data pipelines that replace manual reporting with processes that are validated, repeatable, and easy to hand off. Four years supporting production network infrastructure at Clemson University taught me to design for uptime and for failure.
 
 **How I build:** validate data at the boundary · make jobs re-runnable · document so someone else can own it.
 

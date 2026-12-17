@@ -1,5 +1,10 @@
 <h2 align="center">Zachary T. Wallace</h2>
 <p align="center"><b>Data &amp; Analytics Engineer</b> · Healthcare &amp; Enterprise Data · Atlanta, GA</p>
+<p align="center">
+  <a href="https://github.com/zacharytwallace/zacharytwallace/blob/main/Zachary_T_Wallace_Resume_Public.pdf">Résumé (PDF)</a> ·
+  <a href="https://www.linkedin.com/in/zacharytwallace">LinkedIn</a> ·
+  <a href="https://orcid.org/0009-0000-6173-3089">ORCID</a>
+</p>
 
 I build data pipelines that replace manual reporting with processes that are validated, repeatable, and easy to hand off. Four years supporting production network infrastructure at Clemson University taught me to design for uptime and for failure.
 

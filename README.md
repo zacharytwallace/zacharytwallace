@@ -1,8 +1,8 @@
 <h2 align="center">Zachary T. Wallace</h2>
 <p align="center"><b>Data &amp; Analytics Engineer</b> · Healthcare &amp; Enterprise Data · Atlanta, GA</p>
 <p align="center">
-  <a href="https://github.com/zacharytwallace/zacharytwallace/blob/main/Zachary_T_Wallace_Resume_Public.pdf">Résumé (PDF)</a> ·
-  <a href="https://www.linkedin.com/in/zacharytwallace">LinkedIn</a> ·
+  <a href="https://zacharytwallace.github.io/resume.pdf">Résumé (PDF)</a> ·
+  <a href="https://zacharytwallace.github.io">Website</a> · <a href="https://www.linkedin.com/in/zacharytwallace">LinkedIn</a> ·
   <a href="https://orcid.org/0009-0000-6173-3089">ORCID</a>
 </p>
 
@@ -22,7 +22,7 @@ I build data pipelines that replace manual reporting with processes that are val
 ### Selected work
 
 **[Healthcare data pipeline](https://github.com/zacharytwallace/healthcare-data-pipeline)**: Synthea patient data → Databricks (Unity Catalog, bronze/silver/gold) → dbt models with 25 tests → AI/BI dashboard. Runs daily as a Databricks Job defined in an Asset Bundle; CI runs every model and test on every push.<br>
-<sub>Databricks · dbt · SQL · Python · DuckDB · GitHub Actions</sub>
+<sub>Databricks · dbt · SQL · Python · DuckDB · GitHub Actions · <a href="https://zacharytwallace.github.io/healthcare-pipeline.html">Case study</a></sub>
 
 **Kronos leave report** *(Clemson University)*: Python script that replaced a manual pay-period task. It filters a 1,100+ record pending-leave export to the pay period and counts unapproved requests by supervisor, flagging which supervisors still had requests waiting on them.<br>
 <sub>Python · pandas</sub>
